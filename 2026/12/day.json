@@ -2,7 +2,7 @@
     "status": true,
     "year": "2026",
     "month": "12",
-    "total": 6,
+    "total": 7,
     "data": [
         {
             "day": 1
@@ -21,6 +21,9 @@
         },
         {
             "day": 7
+        },
+        {
+            "day": 8
         }
     ]
 }
